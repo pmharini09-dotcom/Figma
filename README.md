@@ -82,6 +82,7 @@ EVENT NAME <br>
 </center>
 </body>
 </html>
+
 ## OUTPUT:
 <img width="627" height="927" alt="Screenshot 2026-12-12 193942" src="https://github.com/user-attachments/assets/6e405f4f-2e65-497c-96be-d2837355e189" />
 <img width="538" height="933" alt="Screenshot 2026-12-12 194334" src="https://github.com/user-attachments/assets/0e086caa-db6f-4567-ab9a-e3655ed59ecf" />
