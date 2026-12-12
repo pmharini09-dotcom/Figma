@@ -47,7 +47,6 @@ Figma
 </center>
 </body>
 </html>
-
 <html>
 <head>
 <title>Registration</title>
@@ -56,19 +55,18 @@ Figma
 <center><h2>EVENT REGISTRATION</h2></center>
 <br>
 NAME <br>
-<input type="text" size="40"><br><br>
+<input type="text"><br><br>
 REGISTER NUMBER <br>
-<input type="text" size="40"><br><br>
+<input type="text"><br><br>
 DEPARTMENT <br>
-<input type="text" size="40"><br><br>
+<input type="text"><br><br>
 EVENT NAME <br>
-<input type="text" size="40"><br><br>
+<input type="text"><br><br>
 <center>
 <button><a href="thankyou.html">SUBMIT</a></button>
 </center>
 </body>
 </html>
-
 <html>
 <head>
 <title>Thank You</title>
