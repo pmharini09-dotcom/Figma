@@ -33,10 +33,11 @@ Publish the website in the given URL.
 Figma
 
 ## CODE:
+# CULTURALS DAY EVENT
+
+### 1. index.html
+```html
 <html>
-<head>
-<title>Culturals Day</title>
-</head>
 <body bgcolor="#A8E6A3">
 <center>
 <img src="logo.png" width="350">
@@ -48,9 +49,6 @@ Figma
 </body>
 </html>
 <html>
-<head>
-<title>Registration</title>
-</head>
 <body bgcolor="#A8E6A3">
 <center><h2>EVENT REGISTRATION</h2></center>
 <br>
@@ -68,9 +66,6 @@ EVENT NAME <br>
 </body>
 </html>
 <html>
-<head>
-<title>Thank You</title>
-</head>
 <body bgcolor="#A8E6A3">
 <center>
 <br><br><br>
@@ -80,6 +75,7 @@ EVENT NAME <br>
 </center>
 </body>
 </html>
+
 
 ## OUTPUT:
 <img width="627" height="927" alt="Screenshot 2026-12-12 193942" src="https://github.com/user-attachments/assets/6e405f4f-2e65-497c-96be-d2837355e189" />
